@@ -13,6 +13,13 @@ Use this version by default, on white or light backgrounds.
 |-|-|
 | ![](https://github.com/prisma/presskit/raw/main/Assets/full-color/full-color.png) | ⬇️ [**SVG**](https://github.com/prisma/presskit/raw/main/Assets/full-color/full-color.svg) • ⬇️ [**PNG**](https://github.com/prisma/presskit/raw/main/Assets/full-color/full-color.png) • ⬇️ [**PNG (transparent)**](https://github.com/prisma/presskit/raw/main/Assets/full-color/full-color-transparent.png) • ⬇️ [**JPG**](https://github.com/prisma/presskit/raw/main/Assets/full-color/full-color.jpg) |
 
+### Full Color (white text)
+Use this version by default, on dark backgrounds.
+
+| Preview | Downloads |
+|-|-|
+| ![](https://github.com/prisma/presskit/raw/main/Assets/full-color-white/full-color-white.png) | ⬇️ [**SVG**](https://github.com/prisma/presskit/raw/main/Assets/full-color-white/full-color-white.svg) • ⬇️ [**PNG**](https://github.com/prisma/presskit/raw/main/Assets/full-color-white/full-color-white.png) • ⬇️ [**PNG (transparent)**](https://github.com/prisma/presskit/raw/main/Assets/full-color-white/full-color-white-transparent.png) • ⬇️ [**JPG**](https://github.com/prisma/presskit/raw/main/Assets/full-color-white/full-color-white.jpg) |
+
 ### Black
 For light backgrounds when a single-color logo is required.
 
